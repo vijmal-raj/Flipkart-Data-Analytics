@@ -104,7 +104,7 @@ Analyzes product availability, pricing patterns and discount distribution.
 - Discount segment distribution
 - Interactive category filters
 
-![Product and Pricing Analysis](Screenshots/Product_Pricing.png)
+![Product and Pricing Analysis](./dashboard1.png)
 
 ### Dashboard 2 — Brand & Customer Rating Analysis
 
