@@ -112,14 +112,15 @@ Designed to analyze brand presence, product ratings and the relationship between
 
 **Analysis areas:**
 
-- Brand-wise product distribution
-- Category-wise average ratings
-- Customer rating distribution
-- Product price vs customer rating
-- Brand-wise discount comparison
-- Top-rated products
+- Top 10 brands by product count
+- Category-wise average product ratings
+- Product rating distribution
+- Selling price vs customer rating
+- Category-wise rating segmentation
+- Highly rated and low-rated products
+- Product rating coverage and data completeness
 
-![Brand and Customer Rating Analysis](Screenshots/Brand_Rating.png)
+![Brand and Customer Rating Analysis](./dashboard2.png)
 
 ## 📈 Key Business Insights
 
@@ -130,6 +131,12 @@ Designed to analyze brand presence, product ratings and the relationship between
 - Clothing represents the largest product category by listing count.
 - Budget and mid-range products dominate the product catalogue.
 - Discount levels vary significantly across product categories.
+- The average product rating is 3.81 out of 5.
+- The dataset contains 3,371 distinct brand values.
+- 1,123 products have ratings of 4 or above.
+- 342 products have ratings below 3.
+- Approximately 90.75% of product listings lack valid
+  ratings, limiting customer satisfaction analysis.
 
 ## 💡 Business Recommendations
 
